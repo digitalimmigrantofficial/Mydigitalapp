@@ -1,0 +1,118 @@
+name: academic_pro_enhanced
+description: تطبيق أكاديميك برو المحسن مع ميزات حديثة ومتقدمة
+
+publish_to: 'none'
+
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+
+  # UI Components
+  cupertino_icons: 
+  flutter_svg: 
+  lottie: 
+  rive: 
+  flutter_staggered_animations: 
+  animate_do: 
+  flutter_animate: 
+  shimmer: 
+  google_fonts: 
+
+  # State Management
+  provider: 
+  riverpod: 
+  flutter_riverpod: 
+
+  # Storage & Caching
+  shared_preferences: 
+  flutter_secure_storage: 
+  hive: 
+  hive_flutter: 
+
+  # Network & Connectivity
+  connectivity_plus:
+  dio: 
+  cached_network_image: 
+
+  # WebView
+  webview_flutter:
+
+  # Utilities
+  url_launcher: 
+  intl: 
+  uuid: 
+  path_provider: 
+  package_info_plus: 
+  device_info_plus: 
+
+  # Performance
+  flutter_native_splash: 
+
+  # Navigation
+  go_router: 
+  
+  
+  confetti:
+
+  # Development
+  flutter_launcher_icons: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+  
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Light.ttf
+          weight: 300
+
+flutter_native_splash:
+  color: "#6366F1"
+  image: assets/images/splash_logo.png
+  android_12:
+    image: assets/images/splash_logo.png
+    color: "#6366F1"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    background_color: "#6366F1"
+    theme_color: "#6366F1"
+  windows:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+
